@@ -1,0 +1,9 @@
+Modelo\GestionarProductos.class
+Servlets\UsuariosServlet.class
+com\mycompany\project1_javaweb\JakartaRestConfiguration.class
+Modelo\GestionarUsuarios.class
+com\mycompany\project1_javaweb\resources\JakartaEE10Resource.class
+Servlets\ProductosServlet.class
+Modelo\Usuario.class
+Modelo\Producto.class
+Modelo\Persona.class
